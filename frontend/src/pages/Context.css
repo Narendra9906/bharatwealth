@@ -1,0 +1,135 @@
+.context-page { padding: 48px 0 60px; }
+.context-hero { margin-bottom: 32px; }
+
+.context-selector {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+.cs-label { font-size: 10px; color: var(--text-muted); letter-spacing: 0.08em; margin-bottom: 12px; }
+.cs-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.cs-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px 6px 8px;
+  border-radius: 20px;
+  border: 0.5px solid var(--border);
+  background: var(--bg-card2);
+  color: var(--text-secondary);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.cs-pill:hover { border-color: #333; color: var(--text-primary); }
+.csp-avatar {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 8px;
+}
+
+/* Bill hero card */
+.context-bill-card {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.cbc-left { display: flex; align-items: center; gap: 14px; }
+.cbc-avatar {
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+}
+.cbc-name { font-size: 16px; font-weight: 500; color: var(--text-primary); margin-bottom: 3px; }
+.cbc-company { font-size: 12px; color: var(--text-muted); }
+.cbc-right { text-align: right; }
+.cbc-worth-label { font-size: 10px; color: var(--text-muted); margin-bottom: 3px; }
+.cbc-worth-usd {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.cbc-worth-inr { font-size: 13px; color: var(--text-secondary); }
+
+/* Context cards */
+.context-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 32px;
+}
+.ctx-card {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 16px;
+  transition: border-color 0.15s;
+}
+.ctx-card:hover { border-color: #333; }
+.ctx-icon { font-size: 22px; margin-bottom: 10px; }
+.ctx-count {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+.ctx-label { font-size: 13px; color: var(--text-secondary); margin-bottom: 2px; }
+.ctx-sub { font-size: 11px; color: var(--text-muted); }
+
+/* Wow section */
+.wow-section {
+  margin-bottom: 28px;
+}
+.wow-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+.wow-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.wow-card {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+.wow-num {
+  font-family: var(--font-display);
+  font-size: clamp(18px, 2.5vw, 26px);
+  font-weight: 700;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+.wow-label { font-size: 12px; color: var(--text-secondary); line-height: 1.6; }
+
+.ctx-disclaimer {
+  font-size: 11px;
+  color: var(--text-muted);
+  padding-top: 16px;
+  border-top: 0.5px solid var(--border-dim);
+}
+
+@media (max-width: 680px) {
+  .wow-grid { grid-template-columns: 1fr; }
+  .context-grid { grid-template-columns: repeat(2, 1fr); }
+}

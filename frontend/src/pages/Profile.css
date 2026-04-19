@@ -1,0 +1,190 @@
+.profile-page { padding-bottom: 60px; }
+
+.profile-top {
+  padding: 32px 0 0;
+}
+
+.back-btn {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.15s;
+}
+.back-btn:hover { color: var(--gold); }
+
+.profile-header {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding-bottom: 32px;
+  border-bottom: 0.5px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.profile-avatar {
+  width: 72px; height: 72px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.profile-header-info { flex: 1; }
+.profile-rank-badge {
+  font-size: 10px;
+  color: var(--gold);
+  letter-spacing: 0.1em;
+  margin-bottom: 6px;
+  background: #1C1810;
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 20px;
+  border: 0.5px solid var(--gold-dim);
+}
+.profile-name {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 4vw, 34px);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+.profile-company {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+.profile-meta { font-size: 12px; color: var(--text-muted); }
+
+.profile-header-worth {
+  text-align: right;
+  flex-shrink: 0;
+}
+.profile-worth-label { font-size: 10px; color: var(--text-muted); letter-spacing: 0.08em; margin-bottom: 4px; }
+.profile-worth-usd {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.profile-worth-inr { font-size: 14px; color: var(--text-secondary); margin-bottom: 6px; }
+.profile-change { font-size: 12px; }
+.profile-change.up { color: var(--up); }
+.profile-change.down { color: var(--down); }
+
+/* Body grid */
+.profile-body { padding: 32px 0; }
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.profile-section { margin-bottom: 32px; }
+.section-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.profile-bio {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+}
+
+.highlights-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.hi-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+/* Wealth bars */
+.wb-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.wb-label { font-size: 12px; color: var(--text-secondary); min-width: 140px; }
+.wb-track {
+  flex: 1;
+  height: 4px;
+  background: var(--bg-card2);
+  border-radius: 2px;
+  overflow: hidden;
+}
+.wb-fill { height: 100%; border-radius: 2px; transition: width 0.6s ease; }
+.wb-pct { font-size: 11px; color: var(--text-muted); min-width: 30px; text-align: right; }
+
+/* Quick stats */
+.quick-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.qs-card {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+}
+.qs-label { font-size: 10px; color: var(--text-muted); margin-bottom: 6px; }
+.qs-val { font-family: var(--font-display); font-size: 20px; font-weight: 700; }
+
+/* Chart */
+.chart-wrap {
+  background: var(--bg-card);
+  border: 0.5px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.mini-chart { width: 100%; height: 90px; display: block; }
+.chart-years {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chart-year-val { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.cy-year { font-size: 10px; color: var(--text-muted); }
+.cy-val { font-size: 11px; font-weight: 500; }
+
+/* Background info */
+.bg-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin-bottom: 14px;
+  padding-bottom: 14px;
+  border-bottom: 0.5px solid var(--border-dim);
+}
+.bg-row:last-child { border-bottom: none; margin-bottom: 0; }
+.bg-label { font-size: 10px; color: var(--text-muted); letter-spacing: 0.07em; }
+.bg-val { font-size: 13px; color: var(--text-secondary); line-height: 1.5; }
+
+.profile-notfound {
+  padding: 80px 0;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .profile-grid { grid-template-columns: 1fr; gap: 0; }
+  .profile-header-worth { text-align: left; }
+  .profile-worth-usd { font-size: 28px; }
+}
